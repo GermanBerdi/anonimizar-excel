@@ -13,7 +13,7 @@ app.use(errorHandler);
 
 const main = () => {
   const server = app.listen(config.port, HOST, () => {
-    console.log(`API listening on http://${HOST}:${config.port}`);
+    console.log(`✅ API listening on http://${HOST}:${config.port}`);
   });
 
   const shutdown = (signal: string) => {
