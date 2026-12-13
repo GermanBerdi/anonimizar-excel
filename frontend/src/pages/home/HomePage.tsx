@@ -79,15 +79,22 @@ export const HomePage = () => {
           </label>
           <input id="bank-file" type="file" className="hidden" accept={ALLOWED_EXTENSION} onChange={handleFileChange} />
           <span className={`w-72 truncate ${fileError ? "text-red-700" : "text-blue-900"}`}>
-            {fileError ?? selectedFile?.name ?? "Ningún archivo elegido"}
+            {fileError ?? selectedFile?.name ?? "Ningún archivo seleccionado"}
           </span>
           <button type="button" className={utils.buttons.buttonClassName} disabled={selectedFile === null}>
             Procesar
           </button>
           <button type="button" className={utils.buttons.buttonClassName} disabled>
+            Cancelar
+          </button>
+          <button type="button" className={utils.buttons.buttonClassName} disabled>
             Descargar
           </button>
         </div>
+
+        <p className="text-blue-900">
+          <span className="font-bold">Estructura:</span> —
+        </p>
       </div>
 
       <p className="text-gray-500">
